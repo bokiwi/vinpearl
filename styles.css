@@ -1,0 +1,243 @@
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: #f5f7fa;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+/* ========== HEADER ========== */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+    z-index: 1000;
+}
+
+.logo img {
+    width: 70px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #00c3ff;
+}
+
+/* ========== HERO ========== */
+.hero {
+    height: 100vh;
+    position: relative;
+}
+
+.hero-background img {
+    height: 100vh;
+    object-fit: cover;
+    filter: brightness(0.8);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 0 5px 20px rgba(0,0,0,0.7);
+}
+
+.hero-text h1 {
+    font-size: 60px;
+    letter-spacing: 3px;
+    color: white;
+}
+
+.hero-text p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* ========== SECTION CHUNG ========== */
+section {
+    padding: 80px 100px;
+    background: white;
+    margin-bottom: 40px;
+}
+
+section h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #0a3d62;
+}
+/* ========== GIỚI THIỆU ========== */
+.mo-ta {
+    display: flex;
+    align-items: center;
+}
+
+.mo-ta p {
+
+}
+
+.mo-ta-img {
+    border-radius: 50px;
+}
+/* ========== MAP ========== */
+.ban-do h1 {
+    text-align: center;
+}
+.map {
+    padding: 60px 100px;
+    text-align: center;
+}
+
+.map img {
+    margin-top: 20px;
+    border-radius: 12px;
+}
+
+/* ========== Tiện ích ========== */
+.container {
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    gap: 25px;
+}
+
+.container > div {
+    background: #f0f4f8;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.container > div:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ========== HARBOUR ========== */
+.harbour .mo-ta {
+    margin-top: 40px;
+}
+.harbour-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.harbour-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.harbour-container > div {
+    background: #f8f9fa;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.harbour-container > div:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.show-info {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.show-info-time,
+.show-info-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+.show-info-time-icon{
+    width: 24px;
+}
+.show-info-location-icon {
+    width: 12px;
+}
+
+/* ========== PHÂN KHU VINWONDERS ========== */
+.phan-khu > div {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.even {
+    flex-direction: row-reverse;
+}
+.anh-pk img {
+    border-radius: 15px;
+}
+
+/* ========== GOLF ========== */
+.golf {
+    text-align: center;
+}
+
+.golf p {
+    max-width: 900px;
+    margin: 20px auto 40px;
+}
+
+.golf-img {
+    display: flex;
+    gap: 20px;
+}
+.golf-img img {
+    border-radius: 12px;
+}
+
+/* ========== KHÁCH SẠN ========== */
+.nghi-duong-container > div {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+.hotel-img img {
+    border-radius: 15px;
+}
+
+/* ========== FOOTER ========== */
+footer {
+    background: #0a3d62;
+    height: 120px;
+}
